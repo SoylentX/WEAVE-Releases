@@ -3,13 +3,13 @@
   "download_url": "https://github.com/SoylentX/WEAVE-Releases/releases/download/v2.0.13/calculator.exe",
   "exe_name": "calculator.exe",
   "mandatory": true,
-  "sha256": "66688ae6f902c6b47df9c24dc959abcfe5d433d5671cfc87395a35d156dcf5a9",
+  "sha256": "834e7315784184f70d8946702a7d5558c1a91837d46e66ac099eb3375957ceaf",
   "weave_signed_update": {
-    "payload": "eyJzY2hlbWEiOjEsInByb2R1Y3QiOiJ3ZWF2ZS1wYWlkIiwiY2hhbm5lbCI6InN0YWJsZSIsInNlcXVlbmNlIjoyMTMwMCwidmVyc2lvbiI6IjIuMC4xMyIsImRvd25sb2FkX3VybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9Tb3lsZW50WC9XRUFWRS1SZWxlYXNlcy9yZWxlYXNlcy9kb3dubG9hZC92Mi4wLjEzL2NhbGN1bGF0b3IuZXhlIiwiZXhlX25hbWUiOiJjYWxjdWxhdG9yLmV4ZSIsIm1hbmRhdG9yeSI6dHJ1ZSwic2hhMjU2IjoiNjY2ODhhZTZmOTAyYzZiNDdkZjljMjRkYzk1OWFiY2ZlNWQ0MzNkNTY3MWNmYzg3Mzk1YTM1ZDE1NmRjZjVhOSIsImxlbmd0aCI6ODY4ODY0MCwiaXNzdWVkX2F0IjoxNzk3MTIzMTI5LCJleHBpcmVzX2F0IjoxODA0ODk5MTI5fQ",
+    "payload": "eyJzY2hlbWEiOjEsInByb2R1Y3QiOiJ3ZWF2ZS1wYWlkIiwiY2hhbm5lbCI6InN0YWJsZSIsInNlcXVlbmNlIjoyMTMwMSwidmVyc2lvbiI6IjIuMC4xMyIsImRvd25sb2FkX3VybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9Tb3lsZW50WC9XRUFWRS1SZWxlYXNlcy9yZWxlYXNlcy9kb3dubG9hZC92Mi4wLjEzL2NhbGN1bGF0b3IuZXhlIiwiZXhlX25hbWUiOiJjYWxjdWxhdG9yLmV4ZSIsIm1hbmRhdG9yeSI6dHJ1ZSwic2hhMjU2IjoiODM0ZTczMTU3ODQxODRmNzBkODk0NjcwMmE3ZDU1NThjMWE5MTgzN2Q0NmU2NmFjMDk5ZWIzMzc1OTU3Y2VhZiIsImxlbmd0aCI6MTk1NjYwODAsImlzc3VlZF9hdCI6MTc5NzEyMzU4OSwiZXhwaXJlc19hdCI6MTgwNDg5OTU4OX0",
     "signatures": [
       {
         "key_id": "a21592f216f297862416c0ac4bfe30e360ad777d2957f426ddd6108e6580ac6f",
-        "signature": "JvWHEDFX5kXrDECTEsW60QQROEDBTEIHsYdBFrE2C3TrnExwQp0k8ff9RHApnDwUvz9Rj8hR9BQoATzGpQE8DQ"
+        "signature": "ppOoBqAeeku71IrjENDQMP35hJ-Tm7edLOrv_wDA3gthl7b4HjpsEibwKcAJCRs6dbw9IP430TOl5rMfwfjiAw"
       }
     ]
   }
