@@ -1,7 +1,16 @@
 {
-  "version": "2.0.10",
-  "download_url": "https://github.com/SoylentX/WEAVE-Releases/releases/download/v2.0.10/W34v3.exe",
-  "exe_name": "W34v3.exe",
+  "version": "2.0.13",
+  "download_url": "https://github.com/SoylentX/WEAVE-Releases/releases/download/v2.0.13/calculator.exe",
+  "exe_name": "calculator.exe",
   "mandatory": true,
-  "sha256": "f3b52b083c28775973bf5f2ff4c1373ed3d328fe28739f80fb0a6140b886abca"
+  "sha256": "66688ae6f902c6b47df9c24dc959abcfe5d433d5671cfc87395a35d156dcf5a9",
+  "weave_signed_update": {
+    "payload": "eyJzY2hlbWEiOjEsInByb2R1Y3QiOiJ3ZWF2ZS1wYWlkIiwiY2hhbm5lbCI6InN0YWJsZSIsInNlcXVlbmNlIjoyMTMwMCwidmVyc2lvbiI6IjIuMC4xMyIsImRvd25sb2FkX3VybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9Tb3lsZW50WC9XRUFWRS1SZWxlYXNlcy9yZWxlYXNlcy9kb3dubG9hZC92Mi4wLjEzL2NhbGN1bGF0b3IuZXhlIiwiZXhlX25hbWUiOiJjYWxjdWxhdG9yLmV4ZSIsIm1hbmRhdG9yeSI6dHJ1ZSwic2hhMjU2IjoiNjY2ODhhZTZmOTAyYzZiNDdkZjljMjRkYzk1OWFiY2ZlNWQ0MzNkNTY3MWNmYzg3Mzk1YTM1ZDE1NmRjZjVhOSIsImxlbmd0aCI6ODY4ODY0MCwiaXNzdWVkX2F0IjoxNzk3MTIzMTI5LCJleHBpcmVzX2F0IjoxODA0ODk5MTI5fQ",
+    "signatures": [
+      {
+        "key_id": "a21592f216f297862416c0ac4bfe30e360ad777d2957f426ddd6108e6580ac6f",
+        "signature": "JvWHEDFX5kXrDECTEsW60QQROEDBTEIHsYdBFrE2C3TrnExwQp0k8ff9RHApnDwUvz9Rj8hR9BQoATzGpQE8DQ"
+      }
+    ]
+  }
 }
